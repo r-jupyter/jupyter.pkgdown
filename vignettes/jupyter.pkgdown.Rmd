@@ -1,0 +1,69 @@
+---
+title: "Using jupyter.pkgdown"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{Using jupyter.pkgdown}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+```{r, include = FALSE}
+knitr::opts_chunk$set(collapse = TRUE, comment = "#>")
+```
+
+jupyter.pkgdown is the template of the websites of the
+[r-jupyter](https://github.com/r-jupyter) packages. This page shows what it
+looks like, and how a package uses it.
+
+## Use it in a package
+
+In the package's `_pkgdown.yml`:
+
+```yaml
+url: https://r-jupyter.github.io/<package>/
+
+template:
+  package: jupyter.pkgdown
+  bootstrap: 5
+```
+
+`bootstrap: 5` must be in the package's own file: pkgdown reads it there to
+choose the template's Bootstrap 5 files. Then, in its `DESCRIPTION`, so that the GitHub workflow installs the template
+to build the site, and only then:
+
+```
+Config/Needs/website: r-jupyter/jupyter.pkgdown
+```
+
+The package's `_pkgdown.yml` then holds only what is its own, such as the
+sections of its reference. Where it sets something the template sets too,
+the package wins.
+
+## What it sets
+
+- Bootstrap 5, with a light and a dark mode, in the colours of hera's
+  peacock.
+- Feathers down the right of the pages, and an eye before section titles,
+  such as this one.
+- The navigation bar: the package's reference, articles and news, then
+  menus of the r-jupyter R packages and JupyterLab extensions.
+- The footer.
+
+## Code
+
+Code and its output look like this:
+
+```{r}
+x <- c(peacock = 3, feathers = 100)
+x * 2
+```
+
+Inline code, such as `library(jupyter)`, and
+[links](https://github.com/r-jupyter) use the peacock's colours too.
+
+## Lists and quotes
+
+1. A numbered list,
+2. with a second item.
+
+> A quote, for a note that stands out.

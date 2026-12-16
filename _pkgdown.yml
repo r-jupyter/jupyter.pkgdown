@@ -1,0 +1,5 @@
+url: https://r-jupyter.github.io/jupyter.pkgdown/
+
+template:
+  package: jupyter.pkgdown
+  bootstrap: 5

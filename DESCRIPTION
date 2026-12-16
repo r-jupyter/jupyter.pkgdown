@@ -1,0 +1,21 @@
+Package: jupyter.pkgdown
+Title: 'pkgdown' Template for 'r-jupyter' Packages
+Version: 0.0.0.9000
+Authors@R: c(
+    person("Romain", "François", email = "romain@tada.science",
+        role = c("aut", "cre")),
+    person("tada.science", role = "cph")
+  )
+Description: The look of the websites of the 'r-jupyter' packages: the
+    colours of hera's peacock, feathers down the side of the pages, and the
+    same navigation bar and footer. Packages use it from their
+    '_pkgdown.yml', and 'pkgdown' installs it only to build their sites.
+License: MIT + file LICENSE
+URL: https://r-jupyter.github.io/jupyter.pkgdown/, https://github.com/r-jupyter/jupyter.pkgdown
+BugReports: https://github.com/r-jupyter/jupyter.pkgdown/issues
+Suggests:
+    knitr,
+    rmarkdown
+VignetteBuilder: knitr
+Config/Needs/website: r-jupyter/jupyter.pkgdown
+Encoding: UTF-8

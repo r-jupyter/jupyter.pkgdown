@@ -1,0 +1,33 @@
+# AGENTS.md
+
+Instructions for coding agents and contributors.
+
+## What this is
+
+The pkgdown template of the r-jupyter R packages, an R package without
+functions. Design: [r-jupyter/roadmap#17](https://github.com/r-jupyter/roadmap/issues/17).
+
+- `inst/pkgdown/BS5/_pkgdown.yml`: the defaults of every package's site.
+  A package's own `_pkgdown.yml` overrides them.
+- `inst/pkgdown/BS5/extra.scss` and `inst/pkgdown/BS5/assets/`: the theme.
+- `dev/site/feathers.py`: draws `assets/feathers-*.svg`. Run it from the
+  repository's root.
+- `vignettes/jupyter.pkgdown.Rmd`: what the template looks like, and how to
+  use it. It is the site's *Get started*.
+
+## Invariants
+
+- **Everything every package shares goes here, and nothing that is one
+  package's own:** a package's reference sections, articles and URL stay in
+  its `_pkgdown.yml`.
+- **The menus list the R packages and the JupyterLab extensions of
+  r-jupyter.** Add a repository when it is created; link a package's site
+  instead of its repository once it has one.
+- **The look comes from hera's peacock** (`dev/logo/` in r-jupyter/hera).
+  Changes to the theme show on every site: build hera's site with them
+  before merging.
+
+## Checks
+
+- `R CMD check`, and the pkgdown workflow, which builds this package's own
+  site with the template.

@@ -1,0 +1,52 @@
+# The defaults of every r-jupyter package's site. A package's own
+# _pkgdown.yml adds to them, and wins where both set something.
+
+template:
+  bootstrap: 5
+  light-switch: true
+  bslib:
+    # The colours of hera's peacock: see extra.scss.
+    primary: "#1b7a5e"
+    link-color: "#1b7a5e"
+    link-hover-color: "#0f5c4a"
+
+navbar:
+  structure:
+    left: [reference, articles, news]
+    right: [search, rpackages, extensions, lightswitch, rjupyter, github]
+  components:
+    rpackages:
+      text: R packages
+      menu:
+        - text: hera
+          href: https://r-jupyter.github.io/hera/
+        - text: jupyter
+          href: https://github.com/r-jupyter/jupyter
+        - text: jupyter.notifications
+          href: https://github.com/r-jupyter/jupyter.notifications
+        - text: jupyter.statusbar
+          href: https://github.com/r-jupyter/jupyter.statusbar
+    extensions:
+      text: JupyterLab extensions
+      menu:
+        - text: jupyterlab-r
+          href: https://github.com/r-jupyter/jupyterlab-r
+        - text: jupyterlab-r-errors
+          href: https://github.com/r-jupyter/jupyterlab-r-errors
+        - text: jupyterlab-r-notifications
+          href: https://github.com/r-jupyter/jupyterlab-r-notifications
+        - text: jupyterlab-r-statusbar
+          href: https://github.com/r-jupyter/jupyterlab-r-statusbar
+        - text: jupyterlab-frontend-capabilities
+          href: https://github.com/r-jupyter/jupyterlab-frontend-capabilities
+    rjupyter:
+      text: r-jupyter
+      href: https://github.com/r-jupyter
+      aria-label: The r-jupyter organisation
+
+footer:
+  structure:
+    left: rjupyter
+    right: built_with
+  components:
+    rjupyter: "Part of [r-jupyter](https://github.com/r-jupyter): R as a first-class citizen in Jupyter."
