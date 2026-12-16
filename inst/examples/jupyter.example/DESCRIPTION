@@ -1,0 +1,11 @@
+Package: jupyter.example
+Title: An Example of a Feature Package
+Version: 0.1.0
+Description: Declares a feature, as the r-jupyter packages do, for the
+    examples of jupyter.pkgdown. It has no code.
+License: MIT
+URL: https://github.com/r-jupyter/jupyter.example
+Config/jupyter/feature: Example
+Config/jupyter/capability: r-jupyter.example
+Config/jupyter/protocols: 1, 2
+Config/jupyter/extension: jupyterlab-r-example

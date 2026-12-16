@@ -3,3 +3,9 @@ url: https://r-jupyter.github.io/jupyter.pkgdown/
 template:
   package: jupyter.pkgdown
   bootstrap: 5
+
+reference:
+  - title: Articles of feature packages
+    desc: For the article that explains how a package relates to its extension.
+    contents:
+      - extension_card
