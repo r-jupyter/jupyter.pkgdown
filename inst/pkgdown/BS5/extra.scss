@@ -42,6 +42,19 @@
   background: var(--rj-navy) !important;
 }
 
+/* Items on one line each, with a narrower search, so that the menus fit
+   next to a long package name. */
+
+.navbar .nav-link {
+  white-space: nowrap;
+}
+
+@media (min-width: 992px) {
+  .navbar #search-input {
+    max-width: 11rem;
+  }
+}
+
 .navbar .nav-item > .nav-link.active,
 .navbar .active > .nav-link {
   background: none;
