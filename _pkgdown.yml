@@ -5,7 +5,8 @@ template:
   bootstrap: 5
 
 reference:
-  - title: Articles of feature packages
-    desc: For the article that explains how a package relates to its extension.
+  - title: Articles
+    desc: For the articles of r-jupyter packages, such as the one that explains how a package relates to its extension.
     contents:
       - extension_card
+      - jupyterlab_screenshot

@@ -15,6 +15,12 @@ functions. Design: [r-jupyter/roadmap#17](https://github.com/r-jupyter/roadmap/i
 - `R/extension-card.R`: `extension_card()`, for the articles of feature
   packages, from their `Config/jupyter/*` fields. Those fields are the ones
   `jupyter::jupyter_sitrep()` reads: keep both readings the same.
+- `R/screenshot.R`: `jupyterlab_screenshot()`, and its styles at the end of
+  `extra.scss` (`.rj-screenshot`).
+- `vignettes/figures/`: screenshots of the startup message of
+  `library(jupyter)`, in JupyterLab's light and dark themes, for the
+  article. Taken at twice the pixel density, 960 pixels wide, with no cell
+  active.
 - `inst/examples/jupyter.example/`: the source of an example feature
   package, for the examples and the tests.
 - `vignettes/jupyter.pkgdown.Rmd`: what the template looks like, and how to
