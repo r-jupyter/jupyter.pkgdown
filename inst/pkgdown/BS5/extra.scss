@@ -110,3 +110,40 @@ pre {
 footer {
   border-top: 1px solid var(--rj-border);
 }
+
+/* Screenshots of JupyterLab, from jupyterlab_screenshot(): framed as a
+   window, and the one of the theme that matches the light switch. */
+
+.rj-screenshot {
+  margin: 1.5rem 0;
+}
+
+.rj-screenshot img {
+  border: 1px solid var(--rj-border);
+  border-radius: 0.5rem;
+  box-shadow: 0 0.25rem 1rem rgba(11, 22, 48, 0.12);
+  height: auto;
+  max-width: 100%;
+}
+
+.rj-screenshot-dark {
+  display: none;
+}
+
+[data-bs-theme="dark"] .rj-screenshot-light {
+  display: none;
+}
+
+[data-bs-theme="dark"] .rj-screenshot-dark {
+  display: inline;
+}
+
+[data-bs-theme="dark"] .rj-screenshot img {
+  box-shadow: 0 0.25rem 1rem rgba(0, 0, 0, 0.5);
+}
+
+.rj-screenshot figcaption {
+  color: var(--bs-secondary-color);
+  font-size: 0.9em;
+  margin-top: 0.5rem;
+}

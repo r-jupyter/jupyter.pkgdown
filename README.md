@@ -34,7 +34,7 @@ The GitHub workflow of r-lib/actions, `setup-r-dependencies` with
 `needs: website`, then installs the template to build the site. Users who
 install the package don't get it.
 
-## For the articles of feature packages
+## For articles
 
 `extension_card()` shows both sides of a feature, the R package and its
 JupyterLab extension, from the `Config/jupyter/*` fields of the package's
@@ -43,6 +43,18 @@ it in the article that explains how a package relates to its extension:
 
 ```r
 jupyter.pkgdown::extension_card("jupyter.statusbar")
+```
+
+Most of what r-jupyter packages do shows in JupyterLab:
+`jupyterlab_screenshot()` frames a screenshot, and shows the one of
+JupyterLab's light or dark theme that matches the site's light switch:
+
+```r
+jupyter.pkgdown::jupyterlab_screenshot(
+  "figures/startup-light.png",
+  dark = "figures/startup-dark.png",
+  alt = "library(jupyter) in JupyterLab"
+)
 ```
 
 ## What it holds

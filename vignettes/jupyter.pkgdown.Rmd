@@ -66,6 +66,25 @@ In a package, call it with the package's name, such as
 `extension_card("jupyter.statusbar")`: pkgdown installs the package before it
 builds the site.
 
+## Screenshots of JupyterLab
+
+Most of what the r-jupyter packages do shows in JupyterLab, so their
+articles show screenshots. `jupyterlab_screenshot()` frames them, and given
+one of each of JupyterLab's themes, shows the one that matches the site's
+light switch. Try the switch, at the top right:
+
+```{r}
+jupyterlab_screenshot(
+  "figures/startup-light.png",
+  dark = "figures/startup-dark.png",
+  alt = "library(jupyter) in JupyterLab: the peacock, the attached packages, and the features that work",
+  caption = "The startup message of library(jupyter), in JupyterLab."
+)
+```
+
+Take them at twice the pixel density, of the part of the notebook that
+matters, with no cell active and the mouse away, so that no toolbar shows.
+
 ## Code
 
 Code and its output look like this:
