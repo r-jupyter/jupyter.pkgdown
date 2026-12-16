@@ -49,6 +49,23 @@ the package wins.
   menus of the r-jupyter R packages and JupyterLab extensions.
 - The footer.
 
+## A feature's card
+
+A feature of r-jupyter is an R package and a JupyterLab extension that speak
+a protocol. In the article of a package's site that explains how the
+package relates to its extension, `extension_card()` shows both sides, from
+the `Config/jupyter/*` fields of the package's `DESCRIPTION`:
+
+```{r}
+library(jupyter.pkgdown)
+example <- system.file("examples", "jupyter.example", package = "jupyter.pkgdown")
+extension_card(example)
+```
+
+In a package, call it with the package's name, such as
+`extension_card("jupyter.statusbar")`: pkgdown installs the package before it
+builds the site.
+
 ## Code
 
 Code and its output look like this:

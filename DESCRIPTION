@@ -10,12 +10,20 @@ Description: The look of the websites of the 'r-jupyter' packages: the
     colours of hera's peacock, feathers down the side of the pages, and the
     same navigation bar and footer. Packages use it from their
     '_pkgdown.yml', and 'pkgdown' installs it only to build their sites.
+    Its helpers write the parts that feature packages share in their
+    articles, such as the card of a feature: its R package, its 'JupyterLab'
+    extension, and the protocol between them.
 License: MIT + file LICENSE
 URL: https://r-jupyter.github.io/jupyter.pkgdown/, https://github.com/r-jupyter/jupyter.pkgdown
 BugReports: https://github.com/r-jupyter/jupyter.pkgdown/issues
 Suggests:
     knitr,
-    rmarkdown
+    rmarkdown,
+    testthat (>= 3.0.0),
+    withr
 VignetteBuilder: knitr
 Config/Needs/website: r-jupyter/jupyter.pkgdown
+Config/testthat/edition: 3
 Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Config/roxygen2/version: 8.1.2

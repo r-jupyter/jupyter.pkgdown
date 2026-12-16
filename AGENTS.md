@@ -12,6 +12,11 @@ functions. Design: [r-jupyter/roadmap#17](https://github.com/r-jupyter/roadmap/i
 - `inst/pkgdown/BS5/extra.scss` and `inst/pkgdown/BS5/assets/`: the theme.
 - `dev/site/feathers.py`: draws `assets/feathers-*.svg`. Run it from the
   repository's root.
+- `R/extension-card.R`: `extension_card()`, for the articles of feature
+  packages, from their `Config/jupyter/*` fields. Those fields are the ones
+  `jupyter::jupyter_sitrep()` reads: keep both readings the same.
+- `inst/examples/jupyter.example/`: the source of an example feature
+  package, for the examples and the tests.
 - `vignettes/jupyter.pkgdown.Rmd`: what the template looks like, and how to
   use it. It is the site's *Get started*.
 
@@ -29,5 +34,7 @@ functions. Design: [r-jupyter/roadmap#17](https://github.com/r-jupyter/roadmap/i
 
 ## Checks
 
-- `R CMD check`, and the pkgdown workflow, which builds this package's own
-  site with the template.
+- `R CMD check`, with `NOT_CRAN=true` to run the snapshot tests.
+- The Air format check: `air format .`.
+- The pkgdown workflow, which builds this package's own site with the
+  template.
