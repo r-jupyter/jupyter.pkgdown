@@ -45,8 +45,9 @@ the package wins.
   peacock.
 - Feathers down the right of the pages, and an eye before section titles,
   such as this one.
-- The navigation bar: the package's reference, articles and news, then
-  menus of the r-jupyter R packages and JupyterLab extensions.
+- The navigation bar: the package's reference, articles and news, then the
+  features of r-jupyter, each an R package and a JupyterLab extension, as
+  the [website](https://r-jupyter.github.io/features/) presents them.
 - The footer.
 
 ## A feature's card
