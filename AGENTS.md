@@ -31,9 +31,12 @@ functions. Design: [r-jupyter/roadmap#17](https://github.com/r-jupyter/roadmap/i
 - **Everything every package shares goes here, and nothing that is one
   package's own:** a package's reference sections, articles and URL stay in
   its `_pkgdown.yml`.
-- **The menus list the R packages and the JupyterLab extensions of
-  r-jupyter.** Add a repository when it is created; link a package's site
-  instead of its repository once it has one.
+- **The *Features* menu is the website's.** A feature is an R package and a
+  JupyterLab extension that work together, so the menu lists features, not
+  packages, and links to their pages on the website. It is the same as the
+  *Features* menu of `_quarto.yml` in r-jupyter/r-jupyter.github.io: change
+  both together, until they come from one list
+  (r-jupyter/r-jupyter.github.io#28).
 - **The look comes from hera's peacock** (`dev/logo/` in r-jupyter/hera).
   Changes to the theme show on every site: build hera's site with them
   before merging.

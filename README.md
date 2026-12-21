@@ -60,8 +60,8 @@ jupyter.pkgdown::jupyterlab_screenshot(
 ## What it holds
 
 - `inst/pkgdown/BS5/_pkgdown.yml`: Bootstrap 5, the light switch, the
-  colours, the navigation bar with menus of the R packages and JupyterLab
-  extensions, and the footer.
+  colours, the navigation bar with the *Features* menu of the website, and
+  the footer.
 - `inst/pkgdown/BS5/extra.scss`: the colours of the light and dark modes, the
   feathers, the eye before section titles, code blocks.
 - `inst/pkgdown/BS5/assets/`: the feathers and the eye.

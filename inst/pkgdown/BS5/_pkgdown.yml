@@ -13,40 +13,41 @@ template:
 navbar:
   structure:
     left: [reference, articles, news]
-    right: [search, rpackages, extensions, lightswitch, rjupyter, github]
+    right: [search, features, lightswitch, rjupyter, github]
   components:
-    rpackages:
-      text: R packages
+    # The Features menu of the website, r-jupyter/r-jupyter.github.io
+    # (_quarto.yml): a feature is an R package and a JupyterLab extension
+    # that work together, and the site presents them together. Keep both
+    # menus the same.
+    features:
+      text: Features
       menu:
-        - text: hera
-          href: https://r-jupyter.github.io/hera/
-        - text: jupyter
-          href: https://github.com/r-jupyter/jupyter
-        - text: jupyter.notifications
-          href: https://github.com/r-jupyter/jupyter.notifications
-        - text: jupyter.statusbar
-          href: https://github.com/r-jupyter/jupyter.statusbar
-    extensions:
-      text: JupyterLab extensions
-      menu:
-        - text: jupyterlab-r
-          href: https://github.com/r-jupyter/jupyterlab-r
-        - text: jupyterlab-r-errors
-          href: https://github.com/r-jupyter/jupyterlab-r-errors
-        - text: jupyterlab-r-notifications
-          href: https://github.com/r-jupyter/jupyterlab-r-notifications
-        - text: jupyterlab-r-statusbar
-          href: https://github.com/r-jupyter/jupyterlab-r-statusbar
-        - text: jupyterlab-frontend-capabilities
-          href: https://github.com/r-jupyter/jupyterlab-frontend-capabilities
+        - text: All features
+          href: https://r-jupyter.github.io/features/
+        - text: "---"
+        - text: Errors as panels
+          href: https://r-jupyter.github.io/features/#errors
+        - text: Rich representations
+          href: https://r-jupyter.github.io/features/#display
+        - text: Notifications
+          href: https://r-jupyter.github.io/features/#notifications
+        - text: The status bar
+          href: https://r-jupyter.github.io/features/#statusbar
+        - text: "---"
+        - text: htmlwidgets
+          href: https://r-jupyter.github.io/features/#htmlwidgets
+        - text: Jupyter widgets
+          href: https://r-jupyter.github.io/features/#widgets
+        - text: Conflicts
+          href: https://r-jupyter.github.io/features/#conflicted
     rjupyter:
       text: r-jupyter
-      href: https://github.com/r-jupyter
-      aria-label: The r-jupyter organisation
+      href: https://r-jupyter.github.io/
+      aria-label: The website of r-jupyter
 
 footer:
   structure:
     left: rjupyter
     right: built_with
   components:
-    rjupyter: "Part of [r-jupyter](https://github.com/r-jupyter): R as a first-class citizen in Jupyter."
+    rjupyter: "Part of [r-jupyter](https://r-jupyter.github.io/): R as a first-class citizen in Jupyter."
