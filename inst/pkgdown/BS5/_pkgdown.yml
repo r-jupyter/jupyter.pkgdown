@@ -34,6 +34,8 @@ navbar:
         - text: The status bar
           href: https://r-jupyter.github.io/features/#statusbar
         - text: "---"
+        - text: Progress
+          href: https://r-jupyter.github.io/features/#progress
         - text: htmlwidgets
           href: https://r-jupyter.github.io/features/#htmlwidgets
         - text: Jupyter widgets
