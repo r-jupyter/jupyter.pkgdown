@@ -48,6 +48,9 @@ the package wins.
 - The navigation bar: the package's reference, articles and news, then the
   features of r-jupyter, each an R package and a JupyterLab extension, as
   the [website](https://r-jupyter.github.io/features/) presents them.
+- A popup for the functions that link to a pkgdown site, when pointed at: the
+  title, usage and description of their documentation. The browser reads them
+  from that site then. Functions of R itself only have their link.
 - The footer.
 
 ## A feature's card
