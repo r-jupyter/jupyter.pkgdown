@@ -37,12 +37,12 @@ functions. Design: [r-jupyter/roadmap#17](https://github.com/r-jupyter/roadmap/i
 - **Everything every package shares goes here, and nothing that is one
   package's own:** a package's reference sections, articles and URL stay in
   its `_pkgdown.yml`.
-- **The *Features* menu is the website's.** A feature is an R package and a
-  JupyterLab extension that work together, so the menu lists features, not
-  packages, and links to their pages on the website. It is the same as the
-  *Features* menu of `_quarto.yml` in r-jupyter/r-jupyter.github.io: change
-  both together, until they come from one list
-  (r-jupyter/r-jupyter.github.io#28).
+- **The navigation bar and the footer look like the website's:** their
+  styles follow `_theme/rules.scss` in r-jupyter/r-jupyter.github.io, and
+  `assets/paon.svg` and `assets/footer-fan.svg` are copies of its
+  `assets/logo.svg` and `assets/footer-fan.svg`. Change both together.
+- **No asset is named `logo.svg`:** pkgdown copies a package's own logo to
+  that name, over the template's.
 - **The look comes from hera's peacock** (`dev/logo/` in r-jupyter/hera).
   Changes to the theme show on every site: build hera's site with them
   before merging.

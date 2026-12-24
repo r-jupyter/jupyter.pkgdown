@@ -14,7 +14,7 @@ Description: The look of the websites of the 'r-jupyter' packages: the
     articles, such as the card of a feature: its R package, its 'JupyterLab'
     extension, and the protocol between them.
 License: MIT + file LICENSE
-URL: https://r-jupyter.github.io/jupyter.pkgdown/, https://github.com/r-jupyter/jupyter.pkgdown
+URL: https://paon.science/jupyter.pkgdown/, https://github.com/r-jupyter/jupyter.pkgdown
 BugReports: https://github.com/r-jupyter/jupyter.pkgdown/issues
 Suggests:
     knitr,
