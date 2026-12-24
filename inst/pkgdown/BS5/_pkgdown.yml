@@ -10,46 +10,20 @@ template:
     link-color: "#1b7a5e"
     link-hover-color: "#0f5c4a"
 
+  includes:
+    # The logo of paon.science, before the name of the package: see
+    # extra.scss.
+    before_title: >-
+      <a class="rj-home" href="https://paon.science/" aria-label="paon.science: the R in Jupyter" title="paon.science: the R in Jupyter"></a>
+
 navbar:
   structure:
     left: [reference, articles, news]
-    right: [search, features, lightswitch, rjupyter, github]
-  components:
-    # The Features menu of the website, r-jupyter/r-jupyter.github.io
-    # (_quarto.yml): a feature is an R package and a JupyterLab extension
-    # that work together, and the site presents them together. Keep both
-    # menus the same.
-    features:
-      text: Features
-      menu:
-        - text: All features
-          href: https://r-jupyter.github.io/features/
-        - text: "---"
-        - text: Errors as panels
-          href: https://r-jupyter.github.io/features/#errors
-        - text: Rich representations
-          href: https://r-jupyter.github.io/features/#display
-        - text: Notifications
-          href: https://r-jupyter.github.io/features/#notifications
-        - text: The status bar
-          href: https://r-jupyter.github.io/features/#statusbar
-        - text: "---"
-        - text: Progress
-          href: https://r-jupyter.github.io/features/#progress
-        - text: htmlwidgets
-          href: https://r-jupyter.github.io/features/#htmlwidgets
-        - text: Jupyter widgets
-          href: https://r-jupyter.github.io/features/#widgets
-        - text: Conflicts
-          href: https://r-jupyter.github.io/features/#conflicted
-    rjupyter:
-      text: r-jupyter
-      href: https://r-jupyter.github.io/
-      aria-label: The website of r-jupyter
+    right: [search, lightswitch, github]
 
 footer:
   structure:
-    left: rjupyter
+    left: paon
     right: built_with
   components:
-    rjupyter: "Part of [r-jupyter](https://r-jupyter.github.io/): R as a first-class citizen in Jupyter."
+    paon: "Part of [paon.science](https://paon.science/): the R in Jupyter."

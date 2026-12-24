@@ -20,7 +20,7 @@ looks like, and how a package uses it.
 In the package's `_pkgdown.yml`:
 
 ```yaml
-url: https://r-jupyter.github.io/<package>/
+url: https://paon.science/<package>/
 
 template:
   package: jupyter.pkgdown
@@ -45,13 +45,12 @@ the package wins.
   peacock.
 - Feathers down the right of the pages, and an eye before section titles,
   such as this one.
-- The navigation bar: the package's reference, articles and news, then the
-  features of r-jupyter, each an R package and a JupyterLab extension, as
-  the [website](https://r-jupyter.github.io/features/) presents them.
+- The navigation bar: the logo of [paon.science](https://paon.science/), which
+  links to it, then the package's name, reference, articles and news.
 - A popup for the functions that link to a pkgdown site, when pointed at: the
   title, usage and description of their documentation. The browser reads them
   from that site then. Functions of R itself only have their link.
-- The footer.
+- The footer, with a peacock's tail.
 
 ## A feature's card
 

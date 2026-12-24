@@ -17,6 +17,9 @@
   --rj-border: #dee2e6;
   --rj-code-bg: #f7faf9;
   --rj-feathers: url("../../feathers-light.svg");
+  /* The colours of the eye of a feather, as a line, for the navigation bar
+     and the footer. */
+  --rj-plumage: linear-gradient(90deg, #1f9e90, #2766bd 35%, #1f9e90 60%, #f2b632 82%, #f37726) top / 100% 3px no-repeat border-box;
 }
 
 [data-bs-theme="dark"] {
@@ -31,15 +34,67 @@
   --rj-feathers: url("../../feathers-dark.svg");
 }
 
-/* Navigation: the orange of the logo's hexagon on top. */
+/* Navigation: the colours of a feather on top, on the night of the logo, in
+   both modes, as on paon.science. */
 
 .navbar {
-  border-top: 3px solid var(--rj-orange);
+  --bs-navbar-color: #e6ecf0;
+  --bs-navbar-hover-color: #fff;
+  --bs-navbar-active-color: #fff;
+  --bs-navbar-brand-color: #fff;
+  --bs-navbar-brand-hover-color: #fff;
+  --bs-navbar-toggler-border-color: transparent;
+  background: var(--rj-plumage), linear-gradient(90deg, #06161f, #0f3441) border-box !important;
   border-bottom: 1px solid var(--rj-border);
+  border-top: 3px solid transparent;
+  padding-bottom: 0;
+  padding-top: 0;
 }
 
-[data-bs-theme="dark"] .navbar {
-  background: var(--rj-navy) !important;
+.navbar > .container {
+  align-items: center;
+  min-height: 62px;
+}
+
+.navbar .navbar-nav {
+  --bs-nav-link-color: var(--bs-navbar-color);
+  --bs-nav-link-hover-color: var(--bs-navbar-hover-color);
+  align-items: center;
+}
+
+@media (max-width: 991.98px) {
+  .navbar .navbar-nav {
+    align-items: flex-start;
+  }
+
+  .navbar .navbar-collapse {
+    padding-bottom: 0.75rem;
+  }
+}
+
+.navbar .navbar-toggler-icon {
+  filter: brightness(0) invert(1);
+}
+
+/* The version of the package: gold for one in development, which pkgdown
+   shows in red. */
+
+.navbar .nav-text {
+  color: #b9c6cf !important;
+}
+
+.navbar .nav-text.text-danger {
+  color: var(--rj-gold) !important;
+}
+
+/* The logo of paon.science, which links to it, before the package's name. */
+
+.rj-home {
+  background: url("../../paon.svg") center / contain no-repeat;
+  flex: none;
+  height: 62px;
+  margin-right: 0.75rem;
+  width: 62px;
 }
 
 /* Items on one line each, with a narrower search, so that the menu fits
@@ -127,8 +182,50 @@ pre code a:any-link:not(:hover, :focus-visible) {
   text-decoration: none;
 }
 
+/* The footer: as the navigation bar, over the width of the window, with a
+   peacock's tail in the middle. */
+
 footer {
-  border-top: 1px solid var(--rj-border);
+  align-items: center;
+  border-top: 0;
+  color: #b9c6cf;
+  isolation: isolate;
+  margin-bottom: 0;
+  min-height: 66px;
+  padding-bottom: 0;
+  padding-top: 3px;
+  position: relative;
+}
+
+footer::before {
+  background:
+    var(--rj-plumage),
+    url("../../footer-fan.svg") bottom center / auto 56px no-repeat,
+    linear-gradient(90deg, #06161f, #0f3441 50%, #06161f);
+  bottom: 0;
+  content: "";
+  left: calc(50% - 50vw);
+  position: absolute;
+  right: calc(50% - 50vw);
+  top: 0;
+  z-index: -1;
+}
+
+footer p {
+  margin: 0;
+}
+
+footer a {
+  color: var(--rj-mint);
+}
+
+/* The text goes above the tail where they don't fit side by side. */
+
+@media (max-width: 991.98px) {
+  footer {
+    padding-bottom: 60px;
+    padding-top: 0.75rem;
+  }
 }
 
 /* Screenshots of JupyterLab, from jupyterlab_screenshot(): framed as a

@@ -2,21 +2,21 @@
 
 The [pkgdown](https://pkgdown.r-lib.org) template of the
 [r-jupyter](https://github.com/r-jupyter) packages: the look of their
-websites, in the colours of [hera](https://r-jupyter.github.io/hera/)'s
+websites, in the colours of [hera](https://paon.science/hera/)'s
 peacock, with feathers down the side of the pages, and the same navigation
 bar and footer.
 
 It is an R package, as pkgdown expects of templates, without functions:
 pkgdown reads its files under `inst/pkgdown/BS5/` when it builds another
 package's site. Its own site shows what it looks like:
-<https://r-jupyter.github.io/jupyter.pkgdown/>.
+<https://paon.science/jupyter.pkgdown/>.
 
 ## Use it
 
 In the package's `_pkgdown.yml`:
 
 ```yaml
-url: https://r-jupyter.github.io/<package>/
+url: https://paon.science/<package>/
 
 template:
   package: jupyter.pkgdown
@@ -60,11 +60,12 @@ jupyter.pkgdown::jupyterlab_screenshot(
 ## What it holds
 
 - `inst/pkgdown/BS5/_pkgdown.yml`: Bootstrap 5, the light switch, the
-  colours, the navigation bar with the *Features* menu of the website, and
-  the footer.
+  colours, the navigation bar, with the logo of
+  [paon.science](https://paon.science/), which links to it, and the footer.
 - `inst/pkgdown/BS5/extra.scss`: the colours of the light and dark modes, the
   feathers, the eye before section titles, code blocks.
-- `inst/pkgdown/BS5/assets/`: the feathers and the eye.
+- `inst/pkgdown/BS5/assets/`: the feathers, the eye, the logo of
+  paon.science (`paon.svg`) and the peacock's tail of the footer.
 - `dev/site/feathers.py`: draws the feathers.
 
 The design, and the website of the organisation that will share it, are in
