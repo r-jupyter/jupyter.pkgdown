@@ -115,7 +115,8 @@ format.jupyter_extension_card <- function(x, ...) {
     sprintf("Protocols:            %s", protocols_text(x$protocols)),
     "",
     "Where JupyterLab runs, then reload the page:",
-    paste0("  ", pip_command(x)),
+    paste0("  ", pixi_command(x)),
+    paste0("  ", conda_command(x)),
     "Where the kernel runs, in R:",
     paste0("  ", pak_command(x))
   )
@@ -142,13 +143,20 @@ card_markdown <- function(x) {
     sprintf("| Capability | `%s` |", x$capability),
     sprintf("| Protocols | %s |", protocols_text(x$protocols)),
     "",
-    "Where JupyterLab runs, then reload the page:",
+    "Where JupyterLab runs, with [Pixi](https://pixi.sh), in a project that",
+    "uses conda-forge:",
     "",
     "```sh",
-    pip_command(x),
+    pixi_command(x),
     "```",
     "",
-    "Or every r-jupyter extension at once, with `pip install jupyterlab-r`.",
+    "or with conda or mamba:",
+    "",
+    "```sh",
+    conda_command(x),
+    "```",
+    "",
+    "Then reload the page.",
     "",
     "Where the kernel runs, in R:",
     "",
@@ -163,8 +171,13 @@ protocols_text <- function(protocols) {
   if (length(protocols)) paste(protocols, collapse = ", ") else "none"
 }
 
-pip_command <- function(x) {
-  paste("pip install", x$extension)
+# The extensions are on conda-forge, and not on PyPI.
+pixi_command <- function(x) {
+  paste("pixi add", x$extension)
+}
+
+conda_command <- function(x) {
+  paste("conda install -c conda-forge", x$extension)
 }
 
 pak_command <- function(x) {
