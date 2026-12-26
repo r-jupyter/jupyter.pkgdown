@@ -10,7 +10,8 @@
       Protocols:            1, 2
       
       Where JupyterLab runs, then reload the page:
-        pip install jupyterlab-r-example
+        pixi add jupyterlab-r-example
+        conda install -c conda-forge jupyterlab-r-example
       Where the kernel runs, in R:
         pak::pak("r-jupyter/jupyter.example")
 
@@ -27,13 +28,20 @@
       | Capability | `r-jupyter.example` |
       | Protocols | 1, 2 |
       
-      Where JupyterLab runs, then reload the page:
+      Where JupyterLab runs, with [Pixi](https://pixi.sh), in a project that
+      uses conda-forge:
       
       ```sh
-      pip install jupyterlab-r-example
+      pixi add jupyterlab-r-example
       ```
       
-      Or every r-jupyter extension at once, with `pip install jupyterlab-r`.
+      or with conda or mamba:
+      
+      ```sh
+      conda install -c conda-forge jupyterlab-r-example
+      ```
+      
+      Then reload the page.
       
       Where the kernel runs, in R:
       
