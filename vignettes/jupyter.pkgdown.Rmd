@@ -80,7 +80,7 @@ light switch. Try the switch, at the top right:
 jupyterlab_screenshot(
   "figures/startup-light.png",
   dark = "figures/startup-dark.png",
-  alt = "library(jupyter) in JupyterLab: the peacock, the attached packages, and the features that work",
+  alt = "library(jupyter) in JupyterLab: the peacock, and the features that work",
   caption = "The startup message of library(jupyter), in JupyterLab."
 )
 ```
